@@ -5,7 +5,7 @@ swiftformat = "0.64.8"
 pnpm = "12.29.0"
 node = "24.24.0"
 git-cliff = "2.14.2"
-"npm:prettier" = "3.10.2"
+"npm:prettier" = "3.10.3"
 
 [hooks]
 postinstall = "mise run install"
