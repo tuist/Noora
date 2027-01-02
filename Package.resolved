@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/onevcat/Rainbow",
       "state" : {
-        "revision" : "711ca908ca19d16e577d575c8d0a48151a16bb1b",
-        "version" : "4.2.2"
+        "revision" : "233d71114baaa90b7a29f5b81a38d83762bc8894",
+        "version" : "4.2.3"
       }
     },
     {
